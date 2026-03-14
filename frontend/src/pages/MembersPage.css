@@ -1,0 +1,20 @@
+.members-page { padding: 40px 0; }
+.members-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+.members-header h1 { font-size: 28px; font-weight: 700; }
+.members-filters { display: flex; gap: 12px; margin-bottom: 32px; flex-wrap: wrap; }
+.members-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.member-card { display: flex; flex-direction: column; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; text-decoration: none; color: inherit; transition: all 0.2s; position: relative; }
+.member-card:hover { border-color: var(--primary); transform: translateY(-2px); box-shadow: var(--shadow); }
+.member-avatar-wrap { display: flex; justify-content: center; }
+.member-avatar { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 2px solid var(--border2); }
+.member-avatar-placeholder { width: 72px; height: 72px; border-radius: 50%; border: 2px solid var(--primary); background: var(--surface2); display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 700; color: var(--primary); }
+.member-info { text-align: center; }
+.member-info h3 { font-size: 16px; font-weight: 700; margin-bottom: 2px; }
+.member-username { color: var(--text3); font-size: 12px; }
+.member-job { color: var(--text2); font-size: 13px; margin-top: 4px; }
+.member-location { color: var(--text3); font-size: 12px; margin-top: 2px; }
+.member-bio { color: var(--text2); font-size: 13px; line-height: 1.5; margin-top: 6px; }
+.member-skills { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; margin-top: 8px; }
+.member-status { position: absolute; top: 16px; right: 16px; padding: 3px 10px; border-radius: 99px; font-size: 11px; font-weight: 600; }
+.member-skeleton { height: 200px; background: var(--surface); border-radius: var(--radius); animation: shimmer 1.5s infinite; border: 1px solid var(--border); }
+@media (max-width: 600px) { .members-grid { grid-template-columns: 1fr; } }

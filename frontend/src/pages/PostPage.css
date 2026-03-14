@@ -1,0 +1,43 @@
+.post-page { padding: 40px 0; }
+.back-link { display: inline-block; color: var(--text2); text-decoration: none; margin-bottom: 24px; font-size: 14px; }
+.back-link:hover { color: var(--primary); }
+.post-layout { display: grid; grid-template-columns: 1fr 260px; gap: 28px; align-items: start; }
+.post-full { margin-bottom: 0; }
+.post-full-header { margin-bottom: 20px; }
+.post-meta-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.post-full-title { font-size: 26px; font-weight: 700; margin-bottom: 12px; line-height: 1.3; }
+.post-full-meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.author-link { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--text); }
+.author-link:hover { color: var(--primary); }
+.post-body { font-size: 15px; line-height: 1.8; color: var(--text2); white-space: pre-wrap; margin: 20px 0; }
+.post-actions { display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid var(--border); }
+.vote-btn {
+  padding: 8px 16px; border-radius: var(--radius-sm); background: var(--surface2);
+  border: 1px solid var(--border); color: var(--text2); cursor: pointer; font-family: inherit;
+  font-size: 13px; font-weight: 600; transition: all 0.2s;
+}
+.vote-btn:hover { border-color: var(--primary); color: var(--primary); }
+.vote-btn.down:hover { border-color: var(--danger); color: var(--danger); }
+.vote-num { font-size: 18px; font-weight: 700; }
+.comments-section { margin-top: 32px; }
+.comments-section h2 { font-size: 20px; font-weight: 700; margin-bottom: 20px; }
+.comment-card { margin-bottom: 16px; position: relative; padding: 20px; }
+.comment-card.accepted { border-color: var(--success); }
+.accepted-banner {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(0,212,170,0.15); color: var(--success);
+  padding: 4px 12px; border-radius: 99px; font-size: 13px; font-weight: 600;
+  margin-bottom: 12px;
+}
+.comment-header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.comment-body { font-size: 14px; line-height: 1.7; color: var(--text2); white-space: pre-wrap; }
+.comment-votes { font-size: 12px; color: var(--text3); margin-top: 10px; }
+.reply-form h3 { margin-bottom: 16px; font-size: 18px; }
+.reply-form .btn { margin-top: 12px; }
+.login-to-reply { text-align: center; padding: 24px; }
+.login-to-reply a { color: var(--primary); font-weight: 600; }
+.post-sidebar { position: sticky; top: 80px; }
+.author-mini { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); margin-top: 12px; }
+.author-mini div:last-child { display: flex; flex-direction: column; gap: 2px; }
+.author-mini strong { font-size: 15px; }
+@media (max-width: 900px) { .post-layout { grid-template-columns: 1fr; } .post-sidebar { position: static; } }
